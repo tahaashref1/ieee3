@@ -1,0 +1,85 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #F4F4F9;
+}
+.background{
+    height: 70vh;
+    background-image: url(../image/where-winds-meet-3840x2160-24534.jpg);
+    background-position: top;
+    background-size:cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    overflow: hidden;
+}
+.about{
+    background-color: #23234ccc;
+    border: 2px solid #800DBE;
+    width: 30%;
+    height: 70%;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 25px;
+    line-height: 2;
+}
+.about img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 2px solid #800DBE;
+}
+.about h1{
+    color: #FFFFFF;
+    font-size: 50px;
+    letter-spacing: 3px;
+    font-weight: 900;
+}
+.about p{
+    color: #9C7291;
+    font-size: x-large;
+}
+.add{
+    margin: 30px;
+    text-align: center;
+}
+.add h1{
+    color: #7602BA;
+}
+.add p{
+    color: #8e919d;
+}
+.card{
+    background-color: #FFFFFF;
+    width: 35%;
+    height: 150px;
+    margin: 20px auto;
+    border-radius:10px;
+    text-align: center;
+    border: 1px solid #D1D2D6;
+    padding: 10px;
+}
+.card p{
+    color: #8e919d;
+}
+button{
+    border: 0;
+    background-color:#7602BA ;
+    color: #FFFFFF;
+    padding: 10px;
+    border-radius:10px;
+    margin: 10px;
+}
+.text{
+    border: 3px dotted #800DBE;
+    width: 50%;
+    height: 150px;
+    margin: 10px auto;
+    overflow: auto;
+    padding: 10px;
+}
+.text p{
+    color: #8e919d;
+}
